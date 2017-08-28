@@ -19,7 +19,7 @@ For more details on the language-REGION-Variant, please see the resources at the
 You only need to follow the steps for the level that you are adding. For example, if you are only adding new REGIONS to an existing language, only complete the REGION section. Always complete the final step (test and pull request).
 * [Adding languages](./Adding-languages) (e.g., en, fr, pt, etc...)
 * [Adding REGIONS](./Adding-REGIONS) (e.g., en-US, fr-CA, pt-BR, etc...)
-* [Adding Variants](./Adding-Variants0 (e.g., en-US-Tenant890, en-US-Finance, etc...)
+* [Adding Variants](./Adding-Variants) (e.g., en-US-Tenant890, en-US-Finance, etc...)
 * [Test and submit pull request](./Test-and-Submit-Pull-Request).
 
 ## Additional Resources:
