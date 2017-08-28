@@ -1,16 +1,34 @@
 ## Update the Qlik Sense Application
-After updating all of the language file, complete the following steps:
+After updating all of the language translations, complete the following steps:
+
+
+**WORK IN PROGRESS**
+
 
 ### When adding top level languages (e.g., en, fr, etc...) 
-1. If you added languages (en, fr, etc...) to the database tables. In Data Manager, add any new language to the Industry/Sector tables.
+If you did not make any additions/deletions to the top level languages(en, fr, etc...), you can skip this section. If you added top level languages to the database tables, you will need to make some modifications to the auto-generated load script of the sample application. To do this...
+1. Open the "Multilingual & Multi Tenant-Department Sampler" app from the Hub.
+2. Open Data Manager, add any new language columns to the Industry/Sector tables.
+3. Save the app and continue below...
 
-## For all changes/additions (languages, REGIONs, and Variants)
-1. Run the load script for each load script methods (JSON, RESX, DB) by... and test the following:
-3. Verify that the main sheet changes on language selections.
-4. Review the Data Explorer sheet - Ensure that both tables work correctly.
-5. Review the Language String Explorer sheet - Ensure that you language/REGION/Variant strings were correctly brought in.
-6. Review the Language Section Access sheet - Ensure that the group hierarchy is accurate for your language/REGION/Variant.
-7. Export the Application and add to the .\app folder of this project.
+### For all changes/additions (languages, REGIONs, and/or Variants)
+For all changes, you will need to run the load script for each load script methods (JSON, RESX, DB) and validate that you receive the results you expect. To do this...
+1. Open the "Multilingual & Multi Tenant-Department Sampler" app from the Hub.
+2. Open Load Script
+3. On the "QlikLanguage Strings" section...
+4. Change the "vQlikLangFileExtension" variable to be "json", "resx", and finally "db" and complete the next steps for each time...
 
-## Final step...
-Submit a PULL request and one of the project owners will review and accept/reject your pull request (with comments).
+#### Repeat for each load type...
+1. Reload the app
+2. Open the App (in another tab) and review each of the sheets below...
+3. **DEVELOPER: Data Explorer** - Ensure that both tables work correctly. NOTE: If you added new top level languages, you will need to add them to the "Column based..." table.
+4. **DEVELOPER: Language String Explorer** - Ensure that you language/REGION/Variant strings were correctly brought in.
+5. **DEVELOPER: Language Section Access** - Ensure that the group hierarchy is accurate for your language/REGION/Variant, by selecting a GROUP value and seeing that the correct hierarchy is displayed in the upper-right table.
+6. **Order Analysis** - Verify that all data elements and strings change correctly based on your language selections.
+
+#### Final packaging and submission
+If you encountered any problems, fix them and repeat the testing procedures above. Once all strings are correctly brought over, complete the final packaging steps...
+1. Export the Application and add to the .\app folder of this project.
+2. Upload/Sync to your branch
+3. Submit a PULL request with a description of what you added.
+4. One of the project owners will review and accept/reject your pull request (with comments).
