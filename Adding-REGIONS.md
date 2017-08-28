@@ -18,10 +18,16 @@ You need to make the same language string modifications in three different locat
 4. Remove all name:value pairs that will be the same as the primary language (these values will automatically be inherited from the primary language).
 5. For remaining name:value pairs, modify the second value (after the :, and inside the quotes) for each of the language strings.
 6. Validate that the document is a well formed json file, without extra quotes, colons, comma, etc... (see validator link below)
-6. Save the file.
+7. Save the file.
 
 #### Resource Files: RESX
-Complete all of the steps again, using the steps above but changing "MLjson" to "MLresx" and ".json" to ".resx". Make sure that you use the XML validator in the resource section below.
+1. Duplicate the primary language language file (e.g., ".\strings\MLresx_fr.resx") and edit in your favorite text editor.
+2. Name the file with the lower case 2 digit language identifier and upper case REGION identifier. e.g., "MLresx_fr-CA.resx" for French Canadian.
+3. Update the metadata section by appending your name, date, and language identifier.
+4. Remove all name:value pairs that will be the same as the primary language (these values will automatically be inherited from the primary language).
+5. For remaining name:value pairs, modify the value for each of the named language strings.
+6. Validate that the document is a well formed XML file, without extra quotes, colons, comma, etc... (see validator link below)
+7. Save the file.
 
 #### Finishing up...
 You can now add additional REGIONs by repeating the steps above, or [add Variants](./Adding-Variants) to this REGION, or if you are done adding languages you can proceed to [Test & Submit](./Test-and-Submit-Pull-Request).
