@@ -1,5 +1,5 @@
-## Instructions for adding REGIONs (complete all steps for you changes to be merged)...
-If you are creating a new REGION translation (e.g., en-GB, fr-CA, etc...), start with an existing language strings translation (e.g., en, fr, etc...), if one does not exist, please follow the instructions for [adding a new language](./Adding-languages) first. 
+## Instructions for adding REGIONs
+If you are adding a new REGION translation (e.g., en-GB, fr-CA, etc...), start with an existing language strings translation (e.g., en, fr, etc...), if one does not exist, please follow the instructions for [adding a new language](./Adding-languages) first. 
 
 You need to make the same language string modifications in three different locations. First the database (excel) table; Second, in a JSON file; and Finally, in a RESX file.
 
@@ -24,7 +24,7 @@ You need to make the same language string modifications in three different locat
 Complete all of the steps again, using the steps above but changing "MLjson" to "MLresx" and ".json" to ".resx". Make sure that you use the XML validator in the resource section below.
 
 #### Finishing up...
-You can now [add Variants](./Adding-Variants) to this REGION, or if you are done adding languages you can proceed to [Test & Submit](./Test-and-Submit-Pull-Request).
+You can now add additional REGIONs by repeating the steps above, or [add Variants](./Adding-Variants) to this REGION, or if you are done adding languages you can proceed to [Test & Submit](./Test-and-Submit-Pull-Request).
 
 
 ## Resources:
