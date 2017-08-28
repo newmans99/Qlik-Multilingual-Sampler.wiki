@@ -1,8 +1,3 @@
-UNDER CONSTRUCTION.. Need to break up this page....
-
-
-
-
 ## Introduction
 This sampler is designed to showcase how to build a multi-language application in Qlik Sense.
 
@@ -22,10 +17,10 @@ For more details on the language-REGION-Variant, please see the resources at the
 
 ## High Level Steps
 You only need to follow the steps for the level that you are adding. For example, if you are only adding new REGIONS to an existing language, only complete the REGION section. Always complete the final step (test and pull request).
-* Adding languages (e.g., en, fr, pt, etc...)
-* Adding REGIONS (e.g., en-US, fr-CA, pt-BR, etc...)
-* Adding Variants (e.g., en-US-Tenant890, en-US-Finance, etc...)
-* Test and submit pull request.
+* (Adding languages)[./Adding-languages] (e.g., en, fr, pt, etc...)
+* (Adding REGIONS)[./Adding-REGIONS] (e.g., en-US, fr-CA, pt-BR, etc...)
+* (Adding Variants)[./Adding-Variants] (e.g., en-US-Tenant890, en-US-Finance, etc...)
+* (Test and submit pull request)[./Test-and-Submit-Pull-Request].
 
 ## Additional Resources:
 * BCP47 - https://en.wikipedia.org/wiki/IETF_language_tag
