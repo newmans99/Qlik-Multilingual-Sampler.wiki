@@ -1,5 +1,5 @@
 ## Instructions for adding REGIONs (complete all steps for you changes to be merged)...
-If you are creating a new REGION translation (e.g., en-GB, fr-CA, etc...), start with an existing language strings translation (e.g., en, fr, etc...), if one does not exist, please follow the instructions for [adding a new language](./Adding-languages]) first. 
+If you are creating a new REGION translation (e.g., en-GB, fr-CA, etc...), start with an existing language strings translation (e.g., en, fr, etc...), if one does not exist, please follow the instructions for [adding a new language](./Adding-languages) first. 
 
 You need to make the same language string modifications in three different locations. First the database (excel) table; Second, in a JSON file; and Finally, in a RESX file.
 
