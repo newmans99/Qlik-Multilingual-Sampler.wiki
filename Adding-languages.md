@@ -35,7 +35,7 @@ For Language Strings in the UI, you need to make the same language string modifi
 6. Save the file.
 
 #### Finishing up...
-You can now additional languages by repeating the steps above, or [add REGIONs](./Adding-REGIONS) to this language, or if you are done with translations you can proceed to [Test & Submit](./Test-and-Submit-Pull-Request).
+You can now add additional languages by repeating the steps above, or [add REGIONs](./Adding-REGIONS) to this language, or if you are done with translations you can proceed to [Test & Submit](./Test-and-Submit-Pull-Request).
 
 
 ## Resources:
