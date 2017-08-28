@@ -1,14 +1,3 @@
-
-
-1. Duplicate the language-REGION language file that most closely matches the language, e.g. "MLjson_en-GB.json"
-2. Rename the file with the lower case 2 digit language identifier, the upper case 2 digit region identifier and the mixed case Variant name. e.g., "MLjson_en-GB-Tenant234.json" for British speaking Tenant234 users.
-3. Update the metadata section by appending your name, date, and language identifier.
-4. Remove all names:value pairs that will be the same as the language-REGION (these values will automatically be inherited from the language-REGION file).
-5. For all remaining name:value pairs, modify the second value (after the :, and inside the quotes) for each of the language strings.
-6. Validate that the document is a well formed json file, without extra quotes, colons, comma, etc... (see validator link below)
-7. Save the file
-
-
 ## Instructions for adding Variants
 If you are providing a new Variant translation (e.g., en-GB-Tenant234, fr-CA-Tenant234, en-GB-Finance, en-GB-HR...), start with the existing language-REGION translation (e.g., en-GB, fr-CA), if one does not exist, please follow the instructions for [adding a new REGION](./Adding-REGIONS) first. 
 
