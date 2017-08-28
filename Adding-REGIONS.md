@@ -30,7 +30,7 @@ You need to make the same language string modifications in three different locat
 7. Save the file.
 
 #### Finishing up...
-You can now add additional REGIONs by repeating the steps above, or [add Variants](./Adding-Variants) to this REGION, or if you are done adding languages you can proceed to [Test & Submit](./Test-and-Submit-Pull-Request).
+You can now add additional REGIONs by repeating the steps above, or [add Variants](./Adding-Variants) to this REGION, or if you are done adding REGIONS you can proceed to [Test & Submit](./Test-and-Submit-Pull-Request).
 
 
 ## Resources:
