@@ -30,7 +30,7 @@ You need to make the same language string modifications in three different locat
 7. Save the file.
 
 #### Finishing up...
-You can now add additional Variants by repeating the steps above, or if you are done adding Variants you can proceed to [Test & Submit](./Test-and-Submit-Pull-Request).
+You can now add additional Variants by repeating the steps above, or if you are done adding Variants you can proceed to [adding test users](./Adding-Test-Users) or straight to [Test & Submit](./Test-and-Submit-Pull-Request).
 
 
 ## Resources:
