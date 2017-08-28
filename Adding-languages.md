@@ -1,5 +1,5 @@
-## Instructions for adding languages (complete all steps for you changes to be merged)...
-When adding a new language, you will need to update both the sample database tables for that language and the language strings for the user interface.
+## Instructions for adding languages
+If you are adding a new language translation, you will need to update both the sample database tables for that language and the language strings for the user interface.
 
 ### Sample Database Tables: 
 1. Using Excel, open the ".\data\OrdersData.xls" file.
@@ -26,9 +26,16 @@ For Language Strings in the UI, you need to make the same language string modifi
 5. Validate that the document is a well formed json file, without extra quotes, colons, comma, etc... (see validator link below)
 6. Save the file.
 
-#### Resource Files: RESX - **NEEDS TO BE UPDATED**
-Complete all of the steps again, using the steps above but changing "MLjson" to "MLresx" and ".json" to ".resx". Make sure that you use the XML validator in the resource section below.
+#### Resource Files: RESX
+1. Duplicate the ".\strings\MLresx_default.resx" file and edit in your favorite text editor.
+2. Name the file with the lower case 2 digit language identifier. e.g., ".\strings\MLresx_ku.resx" for Kurdish
+3. Update the metadata section by appending your name, date, and language identifier.
+4. For all name:value pairs, modify the value for each of the language strings.
+5. Validate that the document is a well formed XML file, without extra quotes, colons, comma, etc... (see validator link below)
+6. Save the file.
 
+#### Finishing up...
+You can now additional languages by repeating the steps above, or [add REGIONs](./Adding-REGIONS) to this language, or if you are done with translations you can proceed to [Test & Submit](./Test-and-Submit-Pull-Request).
 
 
 ## Resources:
