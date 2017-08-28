@@ -1,5 +1,6 @@
 Welcome to the Qlik-Multilingual-Sampler wiki!
 
-This site will contain instructions, comments, and other content in the future.
+This wiki contains instructions, comments, for this support of this project.
 
-However for the time being, it will house the instructions on how to add more languages to this sampler.
+Instructions:
+* Adding language strings
