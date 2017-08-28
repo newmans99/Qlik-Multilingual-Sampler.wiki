@@ -26,9 +26,14 @@ For all changes, you will need to run the load script for each load script metho
 5. **DEVELOPER: Language Section Access** - Ensure that the group hierarchy is accurate for your language/REGION/Variant, by selecting a GROUP value and seeing that the correct hierarchy is displayed in the upper-right table.
 6. **Order Analysis** - Verify that all data elements and strings change correctly based on your language selections.
 
+#### Test Users
+If you added test users to the "./data/UsersUDC.xlsx" file, you should create the user's in your OS and log in as each user. If your language preferences show up correctly, then you are finished.
+
 #### Final packaging and submission
 If you encountered any problems, fix them and repeat the testing procedures above. Once all strings are correctly brought over, complete the final packaging steps...
 1. Export the Application and add to the .\app folder of this project.
-2. Upload/Sync to your branch
-3. Submit a PULL request with a description of what you added.
-4. One of the project owners will review and accept/reject your pull request (with comments).
+2. Verify that the Excel file(s) (OrderData.xlsx and potentially UsersUDC.xlsx) are located in the .\data folder of this project.
+3. Verify that your language files (*.json and *.resx) are located in the .\strings folder of this project.
+4. Upload/Sync to your branch
+5. Submit a PULL request with a description of what you added.
+6. One of the project owners will review and accept/reject your pull request (with comments).
