@@ -17,8 +17,8 @@ You need to make the same language string modifications in three different locat
 4. Provide the translation for all StringValue columns and update the BCP47 value based on the IETF language-region standard (language).
 
 #### Resource Files: JSON
-1. Duplicate the "MLjson_default.json" file and edit in your favorite text editor.
-2. Name the file with the lower case 2 digit language identifier. e.g., "MLjson_ku.json" for Kurdish
+1. Duplicate the ".\strings\MLjson_default.json" file and edit in your favorite text editor.
+2. Name the file with the lower case 2 digit language identifier. e.g., ".\strings\MLjson_ku.json" for Kurdish
 3. Update the metadata section by appending your name, date, and language identifier.
 4. For all name:value pairs, modify the second value (after the :, and inside the quotes) for each of the language strings.
 5. Validate that the document is a well formed json file, without extra quotes, colons, comma, etc... (see validator link below)
