@@ -22,10 +22,10 @@ For more details on the language-REGION-Variant, please see the resources at the
 
 ## High Level Steps
 You only need to follow the steps for the level that you are adding. For example, if you are only adding new REGIONS to an existing language, only complete the REGION section. Always complete the final step (test and pull request).
-*. Adding languages (e.g., en, fr, pt, etc...)
-*. Adding REGIONS (e.g., en-US, fr-CA, pt-BR, etc...)
-*. Adding Variants (e.g., en-US-Tenant890, en-US-Finance, etc...)
-*. Test and submit pull request.
+* Adding languages (e.g., en, fr, pt, etc...)
+* Adding REGIONS (e.g., en-US, fr-CA, pt-BR, etc...)
+* Adding Variants (e.g., en-US-Tenant890, en-US-Finance, etc...)
+* Test and submit pull request.
 
 ## Additional Resources:
 * BCP47 - https://en.wikipedia.org/wiki/IETF_language_tag
