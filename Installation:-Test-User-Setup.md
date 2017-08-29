@@ -4,7 +4,7 @@ These implementation steps allow you to assign groups to a user profile so that 
 ## Requirements
 * Qlik Sense Server (does not work with Desktop) Sept/2017 Release or higher.
 * Access to QMC, to update modify User Directory Connectors.
-* Already completed the [Basic Implementation](#basic-installation) steps.
+* Already completed the [Basic Installations](https://github.com/newmans99/Qlik-Multilingual-Sampler/wiki/Installation:-Basic) steps.
 * Microsoft Excel 64bit ODBC Driver Installed [Download](https://www.microsoft.com/en-us/download/details.aspx?displaylang=en&id=13255). NOTE: If you have to install the driver, you may have to restart the server before setting up the UDC.
 
 ## Steps
