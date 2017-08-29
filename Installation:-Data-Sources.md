@@ -1,10 +1,10 @@
 ## Data Source Connection
-This implementation step allows you to update the application with new language strings as well as add data to the application (including data translations).
+These implementation steps allow you to update the application with new language strings as well as add data to the application (including data translations).
 
 ## Requirements
 * Qlik Sense Server (or Desktop) Sept/2017 Release or higher.
 * Access to QMC, to update modify connection string.
-* Already completed the [Basic Implementation](#basic-installation) steps.
+* Already completed the [Basic Installation](https://github.com/newmans99/Qlik-Multilingual-Sampler/wiki/Installation:-Basic) steps.
 
 ## Steps
 1. From Qlik Sense Hub > My Work, Open the "Multilingual & Multi Tenant-Department Sampler"
@@ -14,4 +14,4 @@ This implementation step allows you to update the application with new language 
 5. Test your connection by RELOADing the application from the Load Script Editor.
 
 ## Next Steps
-You can stop here if you only want to update language data/strings. However, if you want to be able to test user preferences you will need to complete the Full Implementation steps.
+You can stop here if you only want to update language data/strings. However, if you want to be able to test user preferences you will need to complete the [Full Implementation](https://github.com/newmans99/Qlik-Multilingual-Sampler/wiki/Full-Implementation) steps.
