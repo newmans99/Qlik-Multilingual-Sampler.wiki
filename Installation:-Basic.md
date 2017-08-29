@@ -1,5 +1,5 @@
 ## Basic Installation
-These steps will get you started quickly to explore the Multilingual Sampler application. After implementing this, you may want to consider implementing the [Advanced Installation](#advanced-installation) so that you can update/modify the strings and/or use the test users for testing user language preference settings.
+These steps will get you started quickly to explore the Multilingual Sampler application.
 
 ### Requirements
 * Qlik Sense Server (or Desktop) Sept/2017 Release or higher.
@@ -21,4 +21,4 @@ These steps will get you started quickly to explore the Multilingual Sampler app
 3. Restart Qlik Sense Desktop (if necessary).
 
 ## Next Steps
-You can be finished with the Basic Steps and explore the application, however if you want to edit the language data/strings or test users, you must complete the Full Implementation steps.
+You can be finished with the Basic Installation Steps and explore the application. However if you want to edit the language data/strings or test users, you must complete the remaining [Full Implementation](https://github.com/newmans99/Qlik-Multilingual-Sampler/wiki/Full-Implementation) steps.
