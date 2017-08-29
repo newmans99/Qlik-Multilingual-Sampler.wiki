@@ -1,3 +1,9 @@
 Welcome to the Qlik-Multilingual-Sampler wiki!
 
-This wiki will contain instructions on how to explore and build on this example. For the time being it contains the instructions on how to [add translations](./How-to-add-more-languages-to-this-Sampler) to this sampler.
+This wiki currently contains 
+* [Full Install Instructions](./wiki/Full-Implementation)
+* How to [add translations](./How-to-add-more-languages-to-this-Sampler)
+
+The Wiki needs to have:
+* Documentation on Load Scripts
+* Other topics related to support the Application Developer.
