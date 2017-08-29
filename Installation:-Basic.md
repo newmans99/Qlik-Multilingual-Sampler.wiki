@@ -21,4 +21,6 @@ These steps will get you started quickly to explore the Multilingual Sampler app
 3. Restart Qlik Sense Desktop (if necessary).
 
 ## Next Steps
-You can be finished with the Basic Installation Steps and explore the application. However if you want to edit the language data/strings or test users, you must complete the remaining [Full Implementation](https://github.com/newmans99/Qlik-Multilingual-Sampler/wiki/Full-Implementation) steps.
+You can be finished with the Basic Installation Steps and start exploring the application. It is recommended that you start by opening the Application from the Hub and going directly to the included "Introduction" Story.
+
+If you want to be able to edit the language data/strings or test users, you must complete the remaining [Full Implementation](https://github.com/newmans99/Qlik-Multilingual-Sampler/wiki/Full-Implementation) steps.
