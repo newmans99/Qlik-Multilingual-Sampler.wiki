@@ -1,5 +1,5 @@
 # Description
-The instructions below contain the complete implementation instructions. If you have already implemented the Basic Installation from the README file, then skip to the [Advanced Installation](#advanced-installation) section below.
+The instructions below contain the complete implementation instructions. If you have already implemented the Basic Installation from the [README](https://github.com/newmans99/Qlik-Multilingual-Sampler) file, then skip to the [Advanced Installation](#advanced-installation) section below.
 
 ## Basic Installation
 These steps will get you started quickly to explore the Multilingual Sampler application. After implementing this, you may want to consider implementing the [Advanced Installation](#advanced-installation) so that you can update/modify the strings and/or use the test users for testing user language preference settings.
