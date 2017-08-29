@@ -41,3 +41,6 @@ These implementation steps allow you to assign groups to a user profile so that 
 2. Log in as each user created above
 3. From the Stream, open the "Multilingual & Multi Tenant-Department Sampler"
 4. Navigate to the first sheet and see that it is in the user's preferred language.
+
+## Next Steps
+You have completed the final installation steps. You can now freely [add/update languages](https://github.com/newmans99/Qlik-Multilingual-Sampler/wiki/How-to-add-more-languages-to-this-Sampler) and explore the application.
