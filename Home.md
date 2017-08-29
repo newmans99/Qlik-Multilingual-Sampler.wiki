@@ -5,5 +5,6 @@ This wiki currently contains
 * How to [add translations](./How-to-add-more-languages-to-this-Sampler)
 
 The Wiki needs to have:
-* Documentation on Load Scripts
+* Explore the Application Section.
+* Documentation of the Load Scripts.
 * Other topics related to support the Application Developer.
