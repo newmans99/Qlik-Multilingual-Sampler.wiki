@@ -2,7 +2,7 @@
 These steps will get you started quickly to explore the Multilingual Sampler application.
 
 ### Requirements
-* Qlik Sense Server (or Desktop) Sept/2017 Release or higher.
+* Qlik Sense Server (or Desktop) Nov/2017 Release or higher.
 * Access to QMC, to upload helper widgets and modify connection string.
 
 #### Steps
@@ -17,7 +17,7 @@ These steps will get you started quickly to explore the Multilingual Sampler app
 **Method 2: Qlik Sense Desktop -**
 <br>NOTE: You will not be able to implement the user language preferences testing steps using Qlik Sense Desktop.
 1. Copy "Your_Unzip_Path\app\Multilingual & Multi Tenant-Department Sampler.qvf" to "<user>\Documents\Qlik\Sense\Apps"
-2. Unzip "Your_Unzip_Path\app\LanguageHelperWidgets.zip" to "<user>\Documents\Qlik\Sense\Extensions"
+2. Unzip "Your_Unzip_Path\app\LanguageHelperWidgets.zip" contents to the "<user>\Documents\Qlik\Sense\Extensions" directory
 3. Restart Qlik Sense Desktop (if necessary).
 
 ## Next Steps
