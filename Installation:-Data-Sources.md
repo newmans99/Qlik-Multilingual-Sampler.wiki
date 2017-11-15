@@ -2,7 +2,7 @@
 These implementation steps allow you to update the application with new language strings as well as add data to the application (including data translations).
 
 ## Requirements
-* Qlik Sense Server (or Desktop) Sept/2017 Release or higher.
+* Qlik Sense Server (or Desktop) Nov/2017 Release or higher.
 * Access to QMC, to update modify connection string.
 * Already completed the [Basic Installation](https://github.com/newmans99/Qlik-Multilingual-Sampler/wiki/Installation:-Basic) steps.
 
