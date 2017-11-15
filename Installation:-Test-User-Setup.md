@@ -2,7 +2,7 @@
 These implementation steps allow you to assign groups to a user profile so that you can test logging in as different users.
 
 ## Requirements
-* Qlik Sense Server (does not work with Desktop) Sept/2017 Release or higher.
+* Qlik Sense Server (does not work with Desktop) Nov/2017 Release or higher.
 * Access to QMC, to update modify User Directory Connectors.
 * Already completed the [Basic Installations](https://github.com/newmans99/Qlik-Multilingual-Sampler/wiki/Installation:-Basic) steps.
 * Microsoft Excel 64bit ODBC Driver Installed [Download](https://www.microsoft.com/en-us/download/details.aspx?displaylang=en&id=13255). NOTE: If you have to install the driver, you may have to restart the server before setting up the UDC.
@@ -26,15 +26,12 @@ These implementation steps allow you to assign groups to a user profile so that 
 3. Create a new user, for each user in the Excel file (suggestion: make password as as userid for testing purposes). Make sure to uncheck "must change password", and check "password never expires".
 
 **Update and publish application:**
-1. Using your favorite text editor, open "Your_Unzip_Path\app\loadscripts\SECTION_ACCESS.qvs"
-2. Comment out the following lines: 52, 53
-3. Uncomment out the following lines: 55, 68
-4. Save the file.
-5. From Qlik Sense Hub > My Work, Open the "Multilingual & Multi Tenant-Department Sampler"
-6. Using the Navigation Menu, select "Data Load Editor" to edit the Load Script
-7. Reload application
-8. From Qlik Sense QMC > Apps...
-9. Publish the "Multilingual & Multi Tenant-Department Sampler" app to a stream available to your users (probably Everyone).
+1. From Qlik Sense Hub > My Work, Open the "Multilingual & Multi Tenant-Department Sampler"
+2. Using the Navigation Menu, select "Data Load Editor" to edit the Load Script
+3. On the "Demo Variables" Section, modify the "vQlikLangApplySecurity" variable to be set to 'True()'
+4. Reload the App
+5. From Qlik Sense QMC > Apps...
+6. Publish the "Multilingual & Multi Tenant-Department Sampler" app to a stream available to your users (probably Everyone).
 
 **Test Setup:**
 1. Open your Qlik Sense URL
